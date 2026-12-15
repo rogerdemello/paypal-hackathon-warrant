@@ -11,7 +11,6 @@
 | | |
 |---|---|
 | **Hosted demo** | https://warrant-paypal.onrender.com (free Render instance: the first load after idle takes about a minute). It runs the built-in PayPal simulator, not the real sandbox. No sign-up; the console and Dispute Lab are open |
-| **Demo video (under 3 min)** | `<YOUTUBE_URL>`: not recorded yet |
 | **Run it now** | `pnpm install && pnpm dev`, then http://localhost:5173. No accounts or keys |
 | **Sandbox test logins** | See [docs/setup.md](docs/setup.md#judge-test-accounts) |
 | **Built for** | [PayPal AI Hackathon](https://paypalaihackathon.devpost.com/) |
